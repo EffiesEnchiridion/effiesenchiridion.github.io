@@ -4,4 +4,4 @@ layout: shell
 <article data-record="{% capture record %}{"title":{{ page.title | jsonify }},"author":{{ page.author | jsonify }},"year":{{ page.year | jsonify }},"kind":{{ page.kind | jsonify }},"stamp":{{ page.stamp | jsonify }},"picture":{{ page.picture | jsonify }},"revision":{{ page.revision | jsonify }},"legacy":{{ page.legacy | jsonify }},"path":{{ page.path | jsonify }},"type":{{ page.section | jsonify }},"url":{{ page.url | jsonify }}}{% endcapture %}{{ record | escape }}"><a class="label" href="{% if page.section == 'journal' %}/journal/{% else %}/notes/{% endif %}">← {% if page.section == 'journal' %}Research Journal{% else %}Reading Notes{% endif %}</a>
 {% unless page.legacy %}<h1>{{ page.title | escape }}</h1>{{ page.author | escape }} · {{ page.year | escape }}{% endunless %}
 <div class="postbody">{% if page.rich %}{{ page.rich }}{% else %}{{ content }}{% endif %}</div>
-{% if page.picture and page.picture != "" %}<img src="{{ page.picture | escape }}" alt="配图">{% endif %}</article>
+{% if page.picture and page.picture != "" %}<img src="{{ page.picture | escape }}" alt="Illustration">{% endif %}</article>

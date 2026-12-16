@@ -77,11 +77,11 @@ dialog img{display:block;max-width:94vw;max-height:82vh;object-fit:contain}
 .trial button{background:var(--ink);color:white;justify-self:start;padding:9px 18px;border-radius:4px}
 .trial small{color:var(--secondary);font-size:.93rem}
 @media(max-width:930px){nav{width:100%;justify-content:flex-start;gap:12px 20px}}
-</style><link rel="stylesheet" href="/write.css">
+</style><link rel="stylesheet" href="/write.css?v=2">
 <header><a class="logo" href="/"><b>♣</b>Effie’s Archive</a><nav><a href="/">Home</a><a href="/notes/">Reading Notes</a><a href="/journal/">Research Journal</a><a href="/fragments/">Fragments</a><a href="/gallery/">Gallery</a><a href="/about/">About</a></nav></header>
 <main>{{ content }}</main>
-<footer><span>Yifei Xu · Kyoto University</span><div class="group"><a href="https://researchmap.jp/xuyifei">Researchmap ↗</a><a href="https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202601015025298516">J-GLOBAL ↗</a></div><button id="admin">Admin</button></footer>
-<div id="msg" role="status"></div><dialog aria-label="查看图片"><button>关闭 ×</button><img alt=""></dialog><script>
+<footer><span>Yifei Xu · Kyoto University</span>{% unless page.url == '/about/' %}<div class="group"><a href="https://researchmap.jp/xuyifei">Researchmap ↗</a><a href="https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202601015025298516">J-GLOBAL ↗</a></div>{% endunless %}<button id="admin">Admin</button></footer>
+<div id="msg" role="status"></div><dialog aria-label="View image"><button>Close ×</button><img alt=""></dialog><script>
 const viewer=document.querySelector('dialog')
 function zoom(img){
 viewer.querySelector('img').src=img.src
@@ -104,7 +104,7 @@ const article=document.querySelector('article')
 if(!article)return
 const bar=document.createElement('div')
 bar.className='bar'
-bar.innerHTML='<div class="adjust" role="group" aria-label="阅读设置"><button aria-label="缩小字号">A−</button><button aria-label="放大字号">A+</button><button aria-pressed="false">加粗</button></div>'
+bar.innerHTML='<div class="adjust" role="group" aria-label="Reading settings"><button aria-label="Decrease text size">A−</button><button aria-label="Increase text size">A+</button><button aria-pressed="false">Bold</button></div>'
 bar.prepend(article.querySelector('.label'));article.prepend(bar)
 const [minus,plus,bold]=bar.querySelectorAll('button')
 function update(){
@@ -129,7 +129,7 @@ const input=document.querySelector('.tools input'), buttons=document.querySelect
 function filter(){let n=0;for(let a of entries()){let yes=(kind==='All'||a.dataset.kind===kind)&&a.textContent.toLowerCase().includes(input.value.trim().toLowerCase());a.style.display=yes?'':'none';if(yes)n++}
 document.querySelector('.num').textContent=String(n).padStart(2,'0');document.querySelector('.empty').hidden=!!n}
 if(input){input.oninput=filter;buttons.forEach(b=>b.onclick=()=>{kind=b.textContent;buttons.forEach(x=>x.classList.toggle('on',x===b));filter()});filter()}
-let headings=document.querySelectorAll('article h2');if(headings.length>1){let d=document.createElement('details');d.innerHTML='<summary>Contents · 目录</summary>';headings.forEach((h,i)=>{h.id='section'+i;let a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;d.append(a)});(document.querySelector("article .postbody")||headings[0]).before(d)}
+let headings=document.querySelectorAll('article h2');if(headings.length>1){let d=document.createElement('details');d.innerHTML='<summary>Contents</summary>';headings.forEach((h,i)=>{h.id='section'+i;let a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;d.append(a)});(document.querySelector("article .postbody")||headings[0]).before(d)}
 }
 init()
-</script><script src="/access.js"></script><script src="/publish.js"></script></html>
+</script><script src="/access.js"></script><script src="/publish.js?v=2"></script></html>
