@@ -1,6 +1,13 @@
 ---
 layout: default
-title: "Kimberley Ens Manning"
+section: notes
+legacy: true
+author: Kimberley Ens Manning
+title: 'The Party Family: Revolutionary Attachments and the Gendered Origins of State
+  Power in China'
+kind: Book
+year: '2023'
+symbol: ♣
 permalink: /notes/manning-party-family/
 ---
 # Kimberley Ens Manning, The Party Family: Revolutionary Attachments and the Gendered Origins of State Power in China (Ithaca, NY: Cornell University Press, 2023)

@@ -1,6 +1,13 @@
 ---
 layout: default
-title: "Jean C. Oi"
+section: notes
+legacy: true
+author: Jean C. Oi
+title: 'State and Peasant in Contemporary China: The Political Economy of Village
+  Government'
+kind: Book
+year: '1989'
+symbol: ♣
 permalink: /notes/oi-state-and-peasant/
 ---
 # Jean C. Oi, *State and Peasant in Contemporary China: The Political Economy of Village Government* (Berkeley: University of California Press, 1989)

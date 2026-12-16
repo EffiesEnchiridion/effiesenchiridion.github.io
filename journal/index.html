@@ -1,0 +1,5 @@
+---
+layout: shell
+title: Research Journal
+---
+<br><br><section class="head"><h2>Research Journal <sup class="num"></sup></h2><div class="tools"><input type="search" placeholder="Search…" aria-label="Search titles and authors"></div></section>{% assign records = site.pages | where: 'section', 'journal' | sort: 'year' | reverse %}{% for item in records %}<a class="entry" data-kind="{{ item.kind | escape }}" href="{{ item.url }}"><span class="year">{{ item.year | escape }}</span><span><strong>{{ item.title | escape }}</strong><small>{{ item.author | escape }} · {{ item.kind | escape }}</small></span><span aria-hidden="true">↗</span></a>{% endfor %}<div hidden class="empty">No journal entries to show.</div>

@@ -1,6 +1,13 @@
 ---
 layout: default
-title: "Kimberley Ens Manning"
+section: notes
+legacy: true
+author: Kimberley Ens Manning
+title: 'The Gendered Politics of Woman-Work: Rethinking Radicalism in the Great Leap
+  Forward'
+kind: Article
+year: '2006'
+symbol: ♥
 permalink: /notes/manning-woman-work/
 ---
 # Kimberley Ens Manning, ‘The Gendered Politics of Woman-Work: Rethinking Radicalism in the Great Leap Forward’, Modern China 32(3) (2006), pp. 349–384.

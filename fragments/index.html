@@ -1,0 +1,5 @@
+---
+layout: shell
+title: Fragments
+---
+<section class="shelf"><h1>Fragments</h1><p>Short notes, questions, and observations.</p><div class="feed">{% assign entries = site.fragments | sort: 'stamp' | reverse %}{% for item in entries %}<section class="fragment" data-record="{% capture record %}{"title":{{ item.title | jsonify }},"author":{{ item.author | jsonify }},"year":{{ item.year | jsonify }},"kind":{{ item.kind | jsonify }},"stamp":{{ item.stamp | jsonify }},"picture":{{ item.picture | jsonify }},"revision":{{ item.revision | jsonify }},"legacy":{{ item.legacy | jsonify }},"path":{{ item.relative_path | jsonify }},"type":{{ 'fragments' | jsonify }}}{% endcapture %}{{ record | escape }}"><time class="label">{{ item.stamp | escape }}</time><div class="postbody">{{ item.rich }}</div>{% if item.picture and item.picture != "" %}<img loading="lazy" src="{{ item.picture | relative_url | escape }}" alt="{{ item.alt | default: item.title | default: 'Image' | escape }}">{% endif %}</section>{% else %}<p class="empty">No fragments yet.</p>{% endfor %}</div></section>

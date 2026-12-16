@@ -1,0 +1,18 @@
+.writer{max-width:740px;margin:24px auto;padding:20px;border:1px solid var(--line);border-radius:6px;background:#fffdf9;line-height:1.65}
+.writer label{display:block;color:var(--secondary);margin:12px 0}
+.writer input,.writer select{display:block;width:100%;padding:8px;border:1px solid var(--line);color:var(--ink);background:white;font:inherit;border-radius:3px}
+.writer .paper,.postbody{overflow-wrap:anywhere;font-size:1.1875rem;line-height:1.85;color:var(--ink)}
+.writer .paper{min-height:170px;max-height:54vh;overflow:auto;white-space:pre-wrap;border:1px solid var(--line);background:white;padding:14px}
+.writer .paper:empty:before{content:'在这里写点什么…';pointer-events:none;color:var(--secondary)}
+.writer .paper p,.postbody p{white-space:normal;margin:.75em 0}
+.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0}
+.controls button,#admin{border:1px solid #9c9182;padding:6px 13px;border-radius:4px;font-size:1rem;line-height:1.5}
+.controls button.primary{color:white;background:var(--ink)}
+.controls button:hover{border-color:var(--accent)}
+.controls button[aria-pressed=true]{background:#ebdfcf}
+.writer img,.postbody img{max-width:100%;max-height:360px}
+.writer small,#msg{color:var(--accent);font-size:1rem}
+.writer b,.writer strong,.postbody b,.postbody strong{font-weight:800}
+.writer [hidden]{display:none}
+#msg:not(:empty){position:fixed;bottom:14px;left:50%;transform:translateX(-50%);max-width:92%;width:max-content;background:var(--ink);padding:12px 20px;color:white;z-index:9;border-radius:6px}
+.plate .postbody{font-size:1rem}.writer button:disabled{opacity:.6}

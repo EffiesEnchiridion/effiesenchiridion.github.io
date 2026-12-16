@@ -1,6 +1,12 @@
 ---
 layout: default
-title: "Zheng Wang"
+section: notes
+legacy: true
+author: Zheng Wang
+title: “State Feminism”? Gender and Socialist State Formation in Maoist China
+kind: Article
+year: '2005'
+symbol: ♠
 permalink: /notes/wang-state-feminism/
 ---
 # Zheng Wang, ‘“State Feminism”? Gender and Socialist State Formation in Maoist China’, Feminist Studies 31(3) (2005), pp. 519–551.

@@ -1,0 +1,5 @@
+---
+layout: shell
+title: Gallery
+---
+<section class="shelf"><h1>Gallery</h1><p>Drawings and photographs.</p><div class="plates">{% assign entries = site.gallery | sort: 'stamp' | reverse %}{% for item in entries %}<figure class="plate" data-record="{% capture record %}{"title":{{ item.title | jsonify }},"author":{{ item.author | jsonify }},"year":{{ item.year | jsonify }},"kind":{{ item.kind | jsonify }},"stamp":{{ item.stamp | jsonify }},"picture":{{ item.picture | jsonify }},"revision":{{ item.revision | jsonify }},"legacy":{{ item.legacy | jsonify }},"path":{{ item.relative_path | jsonify }},"type":{{ 'gallery' | jsonify }}}{% endcapture %}{{ record | escape }}">{% if item.picture and item.picture != "" %}<img loading="lazy" src="{{ item.picture | relative_url | escape }}" alt="{{ item.alt | default: item.title | default: 'Image' | escape }}">{% endif %}<figcaption><strong>{{ item.title | escape }}</strong><time class="label">{{ item.stamp | escape }}</time><div class="postbody">{{ item.rich }}</div></figcaption></figure>{% else %}<p class="empty">No works yet.</p>{% endfor %}</div></section>

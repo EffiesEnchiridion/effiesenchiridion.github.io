@@ -1,0 +1,14 @@
+defaults:
+- scope:
+    path: notes
+  values:
+    layout: default
+- scope:
+    path: journal
+  values:
+    layout: default
+collections:
+  fragments:
+    output: false
+  gallery:
+    output: false

@@ -1,6 +1,12 @@
 ---
 layout: default
-title: "Kin-man Chan"
+section: notes
+legacy: true
+author: Kin-man Chan
+title: 'Intermediate Organizations and Civil Society: The Case of Guangzhou'
+kind: Article
+year: '1999'
+symbol: ♦
 permalink: /notes/chan-intermediate-organizations-and-civil-society/
 ---
 # Kin-man Chan, ‘Intermediate Organizations and Civil Society: The Case of Guangzhou’, China Review (1999), pp. 259–284.

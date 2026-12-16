@@ -1,6 +1,12 @@
 ---
 layout: default
-title: "Qiusha Ma"
+section: notes
+legacy: true
+author: Qiusha Ma
+title: Defining Chinese Nongovernmental Organizations
+kind: Article
+year: '2002'
+symbol: ♠
 permalink: /notes/ma-defining-chinese-nongovernmental-organizations/
 ---
 # Qiusha Ma, ‘Defining Chinese Nongovernmental Organizations’, Voluntas: International Journal of Voluntary and Nonprofit Organizations 13(2) (2002), pp. 113–130.
